@@ -14,6 +14,8 @@ Aplicación en español y autocontenida: abre `index.html` con Chrome o Edge. In
 
 Las notas y controles docentes son visibles si la pantalla sigue proyectando. Guarda periódicamente una copia JSON: el almacenamiento del navegador puede borrarse. El archivo descargado con imágenes no incluye los registros del alumnado; usa el JSON para trasladarlos.
 
+Para eliminar un alumno, selecciónalo en el inicio y pulsa **Eliminar alumno seleccionado**. La confirmación indica cuántos registros se eliminarán y si hay una sesión pendiente. Solo se borran ese alumno y sus datos; puedes cancelar y descargar antes una copia JSON.
+
 ## Ítems
 
 - Grande y pequeño.

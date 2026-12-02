@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "description": "Evaluación infantil de 3 años con actividades para PDI",
-  "scripts": { "test": "node tests/flow.cjs && node tests/recall.cjs" },
-  "devDependencies": { "playwright": "1.58.2" }
+  "scripts": {
+    "test": "node tests/flow.cjs && node tests/recall.cjs && node tests/delete-student.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
 }
