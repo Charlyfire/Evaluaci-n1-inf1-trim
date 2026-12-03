@@ -32,7 +32,7 @@ Para eliminar un alumno, selecciónalo en el inicio y pulsa **Eliminar alumno se
 
 - Elección: **4** al acertar a la primera sin ayuda dirigida, **2** al acertar a la segunda, **1** cuando tras dos errores se ofrece la solución con apoyo.
 - La repetición de la consigna o una adaptación de acceso no reduce los puntos. La ayuda dirigida limita la actividad a 2.
-- Memory: se muestran las cartas durante **3 segundos**. Se registran por separado la exploración, las oportunidades de recordar una pareja ya vista y los errores de recuerdo. Solo estos últimos penalizan: 0 errores → 4; 1 → 3; 2–3 → 2; 4 o más → 1. Tras 5 errores de recuerdo se muestran las parejas con apoyo y se continúa. Los registros antiguos conservan su cálculo basado en intentos, porque no contienen datos sobre qué cartas se habían visto.
+- Memory: todas las cartas empiezan **boca abajo** y se descubren al tocarlas. Se registran por separado la exploración, las oportunidades de recordar una pareja ya vista y los errores de recuerdo. Solo estos últimos penalizan: 0 errores → 4; 1 → 3; 2–3 → 2; 4 o más → 1. Tras 5 errores de recuerdo se muestran las parejas con apoyo y se continúa. Los registros antiguos conservan su cálculo basado en intentos, porque no contienen datos sobre qué cartas se habían visto.
 - La nota del ítem es la media redondeada de cuatro actividades. Si alguna actividad obtiene menos de 4, la nota máxima es 3. Si se acierta a la primera en una o ninguna de las tareas de elección (con al menos dos tareas), la máxima es 2.
 - Si faltan evidencias, queda **Pendiente**. El docente puede revisar la nota, conservando la nota automática y las evidencias.
 
