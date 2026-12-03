@@ -12,6 +12,16 @@ Aplicación en español y autocontenida: abre `index.html` con Chrome o Edge. In
 6. En **Registro docente** se consultan notas, resúmenes de dificultades e historial de intentos. Se puede revisar la nota y añadir una observación docente. Los comentarios quedan vacíos cuando no se observan dificultades.
 7. Descarga CSV para Excel, documento compatible con Word o copia JSON de seguridad. La copia JSON incluye una sesión pendiente y permite trasladarla al mismo juego en otro equipo.
 
+### Guardar los resultados en una memoria USB
+
+Conecta la memoria al equipo que ejecuta la aplicación (por ejemplo, el módulo OPS). En **Registro docente → Exportar resultados**, elige una tabla de notas o el CSV de evidencias:
+
+- **Descargar** usa la descarga habitual del navegador.
+- **Guardar como…** permite poner otro nombre y elegir el USB en el selector del sistema, si la unidad está montada y el navegador permite escribir en ella. Chrome y Edge de escritorio ofrecen esta opción en una página HTTPS compatible, salvo restricciones del equipo.
+- Si no se puede abrir el selector, se inicia una descarga convencional. Busca el archivo en **Descargas** (o en la ubicación configurada en el navegador) y cópialo al USB.
+
+Cancelar no inicia una descarga. La confirmación de guardado directo aparece después de que termine la escritura. Los informes se crean y guardan en el dispositivo, sin enviar los datos del alumnado. Las opciones de copia JSON, importación e impresión no cambian.
+
 Las notas y controles docentes son visibles si la pantalla sigue proyectando. Guarda periódicamente una copia JSON: el almacenamiento del navegador puede borrarse. El archivo descargado con imágenes no incluye los registros del alumnado; usa el JSON para trasladarlos.
 
 Para eliminar un alumno, selecciónalo en el inicio y pulsa **Eliminar alumno seleccionado**. La confirmación indica cuántos registros se eliminarán y si hay una sesión pendiente. Solo se borran ese alumno y sus datos; puedes cancelar y descargar antes una copia JSON.
@@ -53,3 +63,5 @@ npm test
 ```
 
 Para usar un Chromium ya instalado, define `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` con su ruta. Las pruebas usan alumnado ficticio y comprueban familiarización, límite de intentos, continuación tras recargar, las 36 tareas, puntuación del memory, comentarios y exportaciones.
+
+Las pruebas de exportación cubren el flujo de guardado local y la descarga de respaldo. Para incluir Firefox sin selector, instala su navegador de Playwright y usa `PDI_TEST_FIREFOX=1`.
